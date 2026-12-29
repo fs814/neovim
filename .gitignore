@@ -86,3 +86,6 @@ tags
 /contrib/result-*
 
 CMakeUserPresets.json
+neovim.und/codecheck/configs/Background.json
+neovim.und/id.txt
+neovim.und/settings.xml
